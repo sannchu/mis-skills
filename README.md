@@ -4,7 +4,7 @@ Copia de las skills que uso en Claude Code, Codex y T3 Code.
 
 ## Instalar (Windows, PowerShell)
 
-    git clone https://github.com/sannchu/mis-skills
+    git clone -c core.longpaths=true https://github.com/sannchu/mis-skills
     pwsh -ExecutionPolicy Bypass -File mis-skills/instalar.ps1
 
 ## Créditos y licencias
